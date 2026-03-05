@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-lol-gold: #c8aa6e;
+  --color-lol-dark: #0a1428;
+  --color-lol-blue: #0ac8b9;
+}
+
+body {
+  background-color: var(--color-lol-dark);
+  color: white;
+  min-height: 100vh;
+}

@@ -1,0 +1,17 @@
+{
+  "translation": {
+    "dashboard": "Dashboard",
+    "compare": "Compare",
+    "league": "Internal League",
+    "welcome": "Welcome to LoL Tracker SaaS",
+    "stats": "Your Stats",
+    "winrate": "Winrate",
+    "kda": "KDA",
+    "matches": "Matches",
+    "language": "Language",
+    "friends": "Friends Comparison",
+    "points": "Points",
+    "rank": "Rank",
+    "player": "Player"
+  }
+}
